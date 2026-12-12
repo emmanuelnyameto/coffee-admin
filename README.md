@@ -12,12 +12,12 @@ A React single page application: an administrator portal for the fictional store
 - Test suite with Vitest and React Testing Library
 
 ## Tech
-React 18, Vite, React Router 6, json-server 0.17, Vitest, React Testing Library.
+React, Vite, React Router, json-server 0.17, Vitest, React Testing Library.
 Hooks: `useState`, `useEffect`, `useRef`, `useContext`, `useParams`, `useNavigate`, and a custom `useFetch` hook.
 
 ## Setup
 ```bash
-git clone https://github.com/YOUR_USERNAME/coffee-admin.git
+git clone https://github.com/emmanuelnyameto/coffee-admin.git
 cd coffee-admin
 npm install
 ```
